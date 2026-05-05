@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alpha Lauren | Elegance in Every Thread</title>
+  <meta name="description"
+    content="Alpha Lauren - Premium clothing and fashion for men, women, and children. Elegance in every thread.">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Sticky Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top py-3">
+    <div class="container">
+      <a class="navbar-brand brand-logo" href="index.html"><img src="images/logo.png" alt="Alpha Lauren" style="height: 60px; margin-top: -6px; margin-bottom: -6px;"><span class="ms-2 align-middle fw-bold animated-brand-text" style="margin-top: 4px; display: inline-block;">Alpha Lauren</span></a>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="fas fa-bars nav-icon"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="mens.html">Men’s Wear</a></li>
+          <li class="nav-item"><a class="nav-link" href="womens.html">Ladies’ Wear</a></li>
+          <li class="nav-item"><a class="nav-link" href="childrens.html">Children’s Wear</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-3">
+          <a href="cart.html" class="position-relative nav-icon text-decoration-none">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-badge"
+              style="font-size: 0.6rem; display: none;">0</span>
+          </a>
+          <a href="signin.html" class="btn btn-outline-dark btn-sm ms-2" style="border-radius: 0;">Sign In</a>
+          <a href="signup.html" class="btn btn-dark btn-sm" style="border-radius: 0;">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Slider -->
+  <header id="heroCarousel" class="carousel slide hero-section" data-bs-ride="carousel" data-bs-pause="false">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true"
+        aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner h-100">
+      <!-- Slide 1 -->
+      <div class="carousel-item active h-100"
+        style="background-image: url('images/hero.png'); background-size: cover; background-position: center;">
+        <div class="hero-overlay"></div>
+        <div class="container h-100 d-flex align-items-center justify-content-center position-relative z-2">
+          <div class="text-center text-white fade-in-up">
+            <h1 class="hero-title">Elegance in Every Thread.</h1>
+            <p class="hero-subtitle">Discover the new standard of premium modern fashion.</p>
+            <div class="d-flex justify-content-center gap-3 mt-4">
+              <a href="#categories" class="btn btn-primary-custom">Explore Collections</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="carousel-item h-100"
+        style="background-image: url('images/womens.png'); background-size: cover; background-position: center;">
+        <div class="hero-overlay"></div>
+        <div class="container h-100 d-flex align-items-center justify-content-center position-relative z-2">
+          <div class="text-center text-white">
+            <h1 class="hero-title">Timeless Grace.</h1>
+            <p class="hero-subtitle">Explore the latest trends in women's fashion.</p>
+            <div class="d-flex justify-content-center gap-3 mt-4">
+              <a href="womens.html" class="btn btn-primary-custom">Ladies Wear</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="carousel-item h-100"
+        style="background-image: url('images/mens.png'); background-size: cover; background-position: center;">
+        <div class="hero-overlay"></div>
+        <div class="container h-100 d-flex align-items-center justify-content-center position-relative z-2">
+          <div class="text-center text-white">
+            <h1 class="hero-title">Urban Sophistication.</h1>
+            <p class="hero-subtitle">Sharp styling for the modern gentleman.</p>
+            <div class="d-flex justify-content-center gap-3 mt-4">
+              <a href="mens.html" class="btn btn-primary-custom">Mens Wear</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </header>
+
+  <!-- Categories Section -->
+  <section id="categories" class="py-5 bg-white">
+    <div class="container py-4">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="text-uppercase tracking-wide text-muted small fw-bold">Our Collections</span>
+        <h2 class="display-6 fw-bold mt-2">Shop by Category</h2>
+      </div>
+
+      <div class="row g-4">
+        <!-- Mens -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="category-card" onclick="window.location.href='mens.html'">
+            <img src="images/mens.png" alt="Men's Wear">
+            <div class="category-overlay">
+              <h3 class="category-title">Men’s Wear</h3>
+            </div>
+          </div>
+        </div>
+        <!-- Womens -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="category-card" onclick="window.location.href='womens.html'">
+            <img src="images/womens.png" alt="Ladies' Wear">
+            <div class="category-overlay">
+              <h3 class="category-title">Ladies' Wear</h3>
+            </div>
+          </div>
+        </div>
+        <!-- Childrens -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="category-card" onclick="window.location.href='childrens.html'">
+            <img src="images/childrens.png" alt="Children's Wear">
+            <div class="category-overlay">
+              <h3 class="category-title">Children’s Wear</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products Section -->
+  <section class="py-5" style="background-color: var(--color-secondary);">
+    <div class="container py-4">
+      <div class="d-flex justify-content-between align-items-end mb-5" data-aos="fade-up">
+        <div>
+          <span class="text-uppercase tracking-wide text-muted small fw-bold">Trending Now</span>
+          <h2 class="display-6 fw-bold mt-2">Featured Products</h2>
+        </div>
+        <a href="#categories"
+          class="text-dark text-decoration-none fw-bold pb-1 border-bottom border-dark d-none d-md-block">View All</a>
+      </div>
+
+      <div class="row g-4">
+        <!-- Product 1 -->
+        <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="card product-card">
+            <div class="product-img-wrap">
+              <span class="badge-discount">-20%</span>
+              <img src="images/mens.png" alt="Urban Overcoat">
+              <div class="product-actions">
+                <a href="cart.html" class="btn add-to-cart-btn" title="Add to Cart"><i
+                    class="fas fa-shopping-bag"></i></a>
+                <a href="product.html" class="btn" title="View Details"><i class="fas fa-eye"></i></a>
+              </div>
+            </div>
+            <div class="card-body px-0 text-center">
+              <div class="stars mb-1">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                <span class="text-muted small ms-1">(124)</span>
+              </div>
+              <a href="product.html" class="product-title d-block">Premium Urban Overcoat</a>
+              <div class="product-price mt-2">
+                <span class="price-old">$250.00</span> $199.99
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="card product-card">
+            <div class="product-img-wrap">
+              <img src="images/womens.png" alt="Silk Evening Gown">
+              <div class="product-actions">
+                <a href="cart.html" class="btn add-to-cart-btn" title="Add to Cart"><i
+                    class="fas fa-shopping-bag"></i></a>
+                <a href="product.html" class="btn" title="View Details"><i class="fas fa-eye"></i></a>
+              </div>
+            </div>
+            <div class="card-body px-0 text-center">
+              <div class="stars mb-1">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+                <span class="text-muted small ms-1">(89)</span>
+              </div>
+              <a href="product.html" class="product-title d-block">Silk Evening Gown</a>
+              <div class="product-price mt-2">
+                $349.50
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="card product-card">
+            <div class="product-img-wrap">
+              <img src="images/childrens.png" alt="Kids Spring Jacket">
+              <div class="product-actions">
+                <a href="cart.html" class="btn add-to-cart-btn" title="Add to Cart"><i
+                    class="fas fa-shopping-bag"></i></a>
+                <a href="product.html" class="btn" title="View Details"><i class="fas fa-eye"></i></a>
+              </div>
+            </div>
+            <div class="card-body px-0 text-center">
+              <div class="stars mb-1">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="far fa-star"></i>
+                <span class="text-muted small ms-1">(42)</span>
+              </div>
+              <a href="product.html" class="product-title d-block">Kids Spring Jacket</a>
+              <div class="product-price mt-2">
+                $55.00
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+          <div class="card product-card">
+            <div class="product-img-wrap">
+              <span class="badge-discount">NEW</span>
+              <img src="images/hero.png" alt="Signature Collection">
+              <div class="product-actions">
+                <a href="cart.html" class="btn add-to-cart-btn" title="Add to Cart"><i
+                    class="fas fa-shopping-bag"></i></a>
+                <a href="product.html" class="btn" title="View Details"><i class="fas fa-eye"></i></a>
+              </div>
+            </div>
+            <div class="card-body px-0 text-center">
+              <div class="stars mb-1">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+                <span class="text-muted small ms-1">(210)</span>
+              </div>
+              <a href="product.html" class="product-title d-block">Signature Collection Tote</a>
+              <div class="product-price mt-2">
+                $120.00
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-5 d-md-none">
+        <a href="#categories" class="btn btn-outline-dark rounded-0 px-4 py-2">View All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <div class="col-lg-4 pe-lg-5">
+          <h3 class="brand-logo text-white mb-3">Alpha Lauren</h3>
+          <p class="text-muted" style="line-height: 1.8;">Elegance in Every Thread.<br>We provide premium quality
+            clothing that combines modern fashion trends with timeless style.</p>
+          <div class="mt-4">
+            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-pinterest-p"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-4">
+          <h4 class="footer-title">Quick Links</h4>
+          <a href="index.html" class="footer-link">Home</a>
+
+          <a href="about.html" class="footer-link">About Us</a>
+          <a href="contact.html" class="footer-link">Contact</a>
+        </div>
+
+        <div class="col-lg-3 col-md-4">
+          <h4 class="footer-title">Customer Support</h4>
+          <a href="#" class="footer-link">FAQ</a>
+          <a href="#" class="footer-link">Shipping & Delivery</a>
+          <a href="#" class="footer-link">Returns Policy</a>
+          <a href="#" class="footer-link">Track Order</a>
+        </div>
+
+        <div class="col-lg-3 col-md-4">
+          <h4 class="footer-title">Newsletter</h4>
+          <p class="text-muted small mb-3">Subscribe to get special offers, free giveaways, and once-in-a-lifetime
+            deals.</p>
+          <form class="d-flex" onsubmit="event.preventDefault(); alert('Subscribed!');">
+            <input type="email" class="form-control newsletter-input" placeholder="Enter your email" required>
+            <button type="submit" class="btn btn-accent"><i class="fas fa-paper-plane"></i></button>
+          </form>
+          <div class="mt-4 pt-2">
+            <i class="fab fa-cc-visa fs-3 me-2 text-muted"></i>
+            <i class="fab fa-cc-mastercard fs-3 me-2 text-muted"></i>
+            <i class="fab fa-cc-paypal fs-3 me-2 text-muted"></i>
+            <i class="fas fa-money-bill-wave fs-3 text-muted"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="p bordborder-toer-secondary pt-4 mt-4 text-center">
+        <p class="text-muted small mb-0">&copy; 2026 Alpha Lauren. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.css"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS Animation JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+</body>
+
+</html>
